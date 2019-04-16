@@ -7,4 +7,5 @@ https://pdfs.semanticscholar.org/2571/41bb5e722873a890e1e172c2728d11f96e5b.pdf
 e.g., https://genomics10.bu.edu/yangsu/rankgene/oc1.html
 # FEATURE TRANSFORMATION
 E.G., PCA 
+https://en.wikipedia.org/wiki/Singular_value_decomposition
 
