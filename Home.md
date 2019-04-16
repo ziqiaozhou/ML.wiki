@@ -2,5 +2,8 @@ Welcome to the ML wiki!
 #  Decision Tree Regression
 The boundaries of a decision tree by construction are perpendicular to its features. [https://rsyi.github.io/feature-transformation-tree/]
 
+Need to use multivariante decision tree to allow for non-perpendicular boundary
+https://pdfs.semanticscholar.org/2571/41bb5e722873a890e1e172c2728d11f96e5b.pdf
+
 # FEATURE TRANSFORMATION
 E.G., PCA 
